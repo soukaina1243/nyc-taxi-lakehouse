@@ -1,0 +1,6 @@
+services:
+  airflow:
+    environment:
+      LAKEHOUSE_ROOT: abfss://lakehouse@${AZURE_STORAGE_ACCOUNT}.dfs.core.windows.net
+      AZURE_STORAGE_ACCOUNT: ${AZURE_STORAGE_ACCOUNT}
+      AZURE_STORAGE_KEY: ${AZURE_STORAGE_KEY}
